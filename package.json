@@ -1,0 +1,25 @@
+{
+  "name": "storystick-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted story-to-video platform with procedural stickman animation",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm --parallel -r dev",
+    "dev:api": "pnpm --filter @storystick/api dev",
+    "dev:web": "pnpm --filter @storystick/web dev",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "canvas",
+      "@nestjs/core",
+      "esbuild",
+      "msgpackr-extract"
+    ]
+  }
+}
